@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lunsjinnkalling</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #f8f9fa, #e9ecef);
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background-color: #007bff;
+      color: white;
+      padding: 2rem 1rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    .content {
+      padding: 2rem;
+    }
+    .card {
+      background-color: white;
+      margin: 2rem auto;
+      padding: 2rem;
+      max-width: 600px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+    .card p {
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+    }
+    .btn {
+      background-color: #28a745;
+      color: white;
+      padding: 1rem 2rem;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background-color: #218838;
+    }
+    footer {
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      color: #6c757d;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Det er lunsjtid!</h1>
+    <p>Ingen møter. Ingen stress. Bare mat.</p>
+  </header>
+  <div class="content">
+    <div class="card">
+      <p><strong>Dato:</strong> Onsdag 8. oktober</p>
+      <p><strong>Tid:</strong> 11:30 – 12:00</p>
+      <p><strong>Sted:</strong> Kantina, 3. etasje</p>
+      <p>Ta med deg godt humør og en sulten mage – vi sees der!</p>
+      <button class="btn" onclick="alert('Påmelding registrert! (ikke egentlig)')">Meld meg på!</button>
+    </div>
+  </div>
+  <footer>
+    © 2025 Lunsjlaget. Ingen mat, ingen moral.
+  </footer>
+</body>
+</html>
